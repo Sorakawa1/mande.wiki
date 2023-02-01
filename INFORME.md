@@ -14,4 +14,12 @@ El proyecto se desplegó de manera local, por lo que no se deja ningún Script d
 ### Resumen del proyecto:
 El principal objetivo del curso y este proyecto es para que pudiésemos aplicar y profundizar todos los conceptos y metodologías relacionadas con las bases de datos relacionales que se nos impartieron durante el segundo semestre del año 2022 e inicios del 2023, entre las tantos conceptos que abarca el curso de base de datos se enfatizo en el diseño e implementación de una aplicación "MANDE" cuyo núcleo es una base de
 datos relacional la cual emplea herramientas y funcionalidades de otras tanta tecnologías que rondan el mundo de las bases de datos.
-### Objetivos específicos:
+
+### Objetivos específicos logrados:
+● Diseñar y planear la ejecución del desarrollo en un grupo de desarrollo colaborativo
+● Diseñar una base de datos relacional para almacenar los datos del negocio de una
+manera segura y eficiente
+● Implementar la base de datos
+● Diseñar e implementar una API REST para la comunicación de las aplicaciones con
+la base de datos
+● Realizar un informe y una presentación del producto y el proceso de desarrollo.
