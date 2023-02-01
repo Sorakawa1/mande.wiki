@@ -16,10 +16,31 @@ El principal objetivo del curso y este proyecto es para que pudiésemos aplicar 
 datos relacional la cual emplea herramientas y funcionalidades de otras tanta tecnologías que rondan el mundo de las bases de datos.
 
 ### Objetivos específicos logrados:
-● Diseñar y planear la ejecución del desarrollo en un grupo de desarrollo colaborativo
+● Diseñar y planear la ejecución del desarrollo en un grupo de desarrollo colaborativo.
+
 ● Diseñar una base de datos relacional para almacenar los datos del negocio de una
-manera segura y eficiente
-● Implementar la base de datos
+manera segura y eficiente.
+
+● Implementar la base de datos.
+
 ● Diseñar e implementar una API REST para la comunicación de las aplicaciones con
-la base de datos
+la base de datos.
+
 ● Realizar un informe y una presentación del producto y el proceso de desarrollo.
+
+***
+
+### Tecnologías empleadas en el proyecto.
+**NODE JS:** BACK-END.
+
+**EXPRESS:** BACK-END.
+
+**FRAMEWORK EJS:** BACK-END & FRONT-END.
+
+**HTML Y CSS:** FRONT-END.
+
+**BOOTSTRAP 5:** FRONT-END.
+
+**POSTGRESQL Y PG:** DATABASE & CONEXIÓN A LA BASE DE DATOS.
+
+**BCRYPT:** ENCRIPTAR CONTRASEÑAS. 
