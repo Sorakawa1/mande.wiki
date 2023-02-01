@@ -44,3 +44,33 @@ la base de datos.
 **POSTGRESQL Y PG:** DATABASE & CONEXIÓN A LA BASE DE DATOS.
 
 **BCRYPT:** ENCRIPTAR CONTRASEÑAS. 
+
+***
+## MANUAL DE USUARIO
+### INICIO:
+**Primero**, debe clonar la rama del FRONT y también la del BACK en carpetas diferentes, ya que cada una se ejecuta sobre un puerto distinto.
+
+**Segundo**, tener instalado POSTGRESQL y para un mejor manejo pgAdmin4.
+
+**Tercero**, se deben instalar las dependencias registradas en el package.json junto al modulo de **npm**.
+El comando para instalar componentes seria: 
+**npm i dependencies**.
+
+**Cuarto**, ejecutar el servidor, para este caso puede usar la instrucción: **npm run ini.**
+En navegador entramos a la siguiente ruta: http://localhost:3007 para el Front y el  http://localhost:5000 para el BACK.
+
+**Quinto**, aparir de esto, ya podrá ingresar al sistema para hacer un registro o login, ademas podrá realizar consultar a la base de datos por medio de la API del back, ejemplo:
+
+FRONT: http://localhost:3007/login_cliente = Los llevara directamente a la ventana de Login de clientes.
+
+BACK: http://localhost:5000/routes/worker = Mostrara la información de los trabajadores registrados en la base de datos, pero sin interfaz grafica.
+
+***
+### DOCUMENTACIÓN ADICIONAL:
+[Documentación](https://nodejs.org/en/docs/guides/) oficial de NodeJS: Conozca la guía base para entender la sintaxis y funcionamiento de NodeJS.
+
+[Conoce](https://ejs.co/#docs) el framework EJS: Guía oficial de sintaxis y manejo de EJS.
+
+***
+
+
